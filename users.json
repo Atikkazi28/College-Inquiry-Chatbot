@@ -1,0 +1,32 @@
+{
+    "Atik kazi": {
+        "name": "Atik",
+        "email": "atikkazi123@gmail.com",
+        "password": "admin"
+    },
+    "ROBOT": {
+        "name": "robot",
+        "email": "atikkazi1230@gmail.com",
+        "password": "admin"
+    },
+    "AK": {
+        "name": "Atik",
+        "email": "atikkazi123@gmail.com",
+        "password": "ADMIN"
+    },
+    "admin": {
+        "name": "Atik",
+        "email": "atikkazi1230@gmail.com",
+        "password": "admin"
+    },
+    "ak": {
+        "name": "abc",
+        "email": "atikkazi1230@gmail.com",
+        "password": "123456"
+    },
+    "abcd": {
+        "name": "abcd",
+        "email": "atikkazi1230@gmail.com",
+        "password": "12345"
+    }
+}
